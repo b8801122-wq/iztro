@@ -1,0 +1,24 @@
+{
+  "name": "iztro-mcp-worker",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "dayjs": "^1.11.10",
+    "i18next": "^26.3.4",
+    "lunar-lite": "^0.2.8",
+    "lunar-typescript": "^1.8.6",
+    "zod": "^3.24.2"
+  },
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20250401.0",
+    "typescript": "^5.7.3",
+    "wrangler": "^4.10.0"
+  }
+}
