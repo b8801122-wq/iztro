@@ -1,4 +1,2 @@
-/** 当前 iztro 包的版本号，与 package.json 保持一致。 */
-// 使用 require 保持现有 lib 输出目录；Webpack 仅将 version 字段打包到 UMD。
-// eslint-disable-next-line @typescript-eslint/no-var-requires
-export const version: string = require('../package.json').version;
+/** 当前 iztro 包的版本号（已移除对上層 ../package.json 的動態 require，以相容 Cloudflare Workers ESBuild 打包）。 */
+export const version: string = '2.6.5';
